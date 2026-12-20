@@ -83,19 +83,32 @@ scared, leave her alone and she naps (and yawns).
 ## Which AI providers work?
 
 You need an API key from an AI provider. **You buy it from them; it is not
-included with PocketPurr**, and they bill you directly. These were tested on
-a real stick for everything (hearing, answers with tools, voice), in English
-and Hindi:
+included with PocketPurr**, and they bill you directly. Both of these were
+tested on a real stick for everything (hearing, answers with tools, voice):
 
 | Provider | Get a key | Add credit / billing | Prices | How-to |
 | --- | --- | --- | --- | --- |
 | **OpenAI** (default) | [API keys](https://platform.openai.com/api-keys) | [Billing](https://platform.openai.com/settings/organization/billing/overview) | [Pricing](https://openai.com/api/pricing/) | [Quickstart](https://developers.openai.com/api/docs/quickstart) |
 | **Google Gemini** | [Get API key](https://aistudio.google.com/apikey) | [Billing](https://aistudio.google.com/docs/billing) | [Pricing](https://aistudio.google.com/docs/pricing) | [API key guide](https://aistudio.google.com/docs/api-key) |
 
-One key does all three jobs. You can still pick or type any model. Mixing
-providers also works (Claude as the brain and Groq for hearing and voice
-were tested too), and advanced users can point her at any OpenAI-compatible
-server such as Ollama or LM Studio (not tested by us).
+One key does all three jobs. You can still pick or type any model.
+
+**Tested with** (PocketPurr 1.0.0, 20 December 2026, on a real M5StickC Plus2):
+
+| Provider | Brain (answers + tools) | Hearing you | Her voice |
+| --- | --- | --- | --- |
+| **OpenAI** | `gpt-4.1-mini` | `gpt-4o-mini-transcribe` | `gpt-4o-mini-tts`, voice `coral` |
+| **Google Gemini** | `gemini-3.5-flash-lite` | `gemini-3.5-flash-lite` | `gemini-3.8-flash-lite-tts`, voice `Kore` |
+
+These models worked on that date for questions, tools (timers) and spoken
+answers. Providers retire and rename models over time (Google retired
+`gemini-2.5-flash` for new keys in late 2026), so if one stops working,
+type the provider's current model into the settings page; no update is
+needed.
+
+Mixing providers also works (Claude as the brain and Groq for hearing are
+used on the maker's own stick), and advanced users can point her at any
+OpenAI-compatible server such as Ollama or LM Studio (not tested by us).
 
 A typical reply costs about **$0.002–0.003** in API fees, roughly $2–3 per
 1,000 questions, paid straight to the provider.

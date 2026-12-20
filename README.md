@@ -11,7 +11,7 @@ coding needed.
 by M5Stack and other shops.*
 
 <p align="center">
-  <img src="media/meow_moods.gif" width="600" alt="PocketPurr's cat Meow on an M5StickC Plus2: napping, waking up, listening, thinking, talking, getting shaken and purring">
+  <img src="media/meow_moods.gif" width="640" alt="PocketPurr's cat Meow on an M5StickC Plus2: napping, waking up, listening, thinking, talking, getting shaken and purring">
 </p>
 
 <p align="center">

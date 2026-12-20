@@ -7,6 +7,9 @@ hearts when you look after her, brings you small gifts, counts your steps on
 walks and reminds you to drink water. One-click install from Chrome, no
 coding needed.
 
+*PocketPurr is software only: you supply the M5StickC Plus2, sold separately
+by M5Stack and other shops.*
+
 <p align="center">
   <img src="media/meow_moods.gif" width="560" alt="PocketPurr's cat Meow on an M5StickC Plus2: napping, waking up, listening, thinking, talking, getting shaken and purring">
 </p>
@@ -44,7 +47,14 @@ server, no subscription.
   🔦 flashlight, 🎵 little tunes, brightness and volume.
 - 🧠 **She remembers you.** Tell her your name or your sister's birthday and
   she keeps it in mind.
-- 🌏 **English and Hindi.**
+
+<p align="center">
+  <img src="media/pocketpurr_talk.png" width="720" alt="PocketPurr answering a question on the M5StickC Plus2 screen: cats spend about seventy percent of their lives sleeping">
+</p>
+
+<p align="center">
+  <img src="media/pocketpurr_tools.png" width="720" alt="PocketPurr tools on the M5StickC Plus2: dice, timers, TV remote, spirit level, flashlight and tunes">
+</p>
 
 ## Look after her
 
@@ -61,6 +71,10 @@ server, no subscription.
   pocket.
 - 💧 **Gentle nudges** to drink water and stretch, never during your quiet
   hours.
+
+<p align="center">
+  <img src="media/pocketpurr_care.png" width="720" alt="PocketPurr virtual pet care: Meow eating a fish on the M5StickC Plus2, with hearts showing your bond">
+</p>
 
 ## She has moods
 
@@ -79,6 +93,10 @@ scared, leave her alone and she naps (and yawns).
 2. **Connect:** the stick shows a QR code. Scan it with your phone, pick your
    WiFi, tap **Use OpenAI for all** (or Gemini) and paste your key.
 3. **Talk:** hold the front button and ask.
+
+<p align="center">
+  <img src="media/pocketpurr_setup.png" width="720" alt="PocketPurr setup: install from Chrome in a minute, then one OpenAI or Gemini key; tested models listed">
+</p>
 
 ## Which AI providers work?
 
@@ -144,8 +162,8 @@ hotspot works).*
 
 ## What you need
 
-- An **M5StickC Plus2** (the Plus2 specifically). M5Stack, Amazon and
-  AliExpress sell it for about $20.
+- An **M5StickC Plus2** (the Plus2 specifically), **not included**: buy it
+  from M5Stack, Amazon or AliExpress for about $20.
 - A USB-C cable that carries data, and a computer with Chrome or Edge.
 - 2.4 GHz WiFi.
 - **Your own AI API key** from OpenAI or Google Gemini (bought from them,

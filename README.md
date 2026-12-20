@@ -17,6 +17,12 @@ coding needed.
   <a href="[VIDEO LINK]">▶️ Watch her in action</a>
 </p>
 
+> **Bring your own AI key (required, not included).** PocketPurr is the
+> software. To hear, think and talk she uses an AI provider's API that you
+> sign up for and pay for yourself: **OpenAI** or **Google Gemini**, both
+> tested, one key is enough. Typical cost: about $2–3 per 1,000 replies,
+> billed by the provider. [Where to get a key](#which-ai-providers-work)
+
 ---
 
 ## What is PocketPurr?
@@ -71,13 +77,28 @@ scared, leave her alone and she naps (and yawns).
 1. **Install** in about a minute: open the installer page in Chrome or Edge,
    plug in the stick, click Install.
 2. **Connect:** the stick shows a QR code. Scan it with your phone, pick your
-   WiFi, paste your AI keys.
+   WiFi, tap **Use OpenAI for all** (or Gemini) and paste your key.
 3. **Talk:** hold the front button and ask.
 
-You choose the AI for each job: brain, hearing and voice can each be Claude,
-OpenAI, Gemini, Groq, or any OpenAI-compatible server (Ollama, LM Studio,
-OpenRouter). A typical reply costs about **$0.002–0.003** in API fees,
-roughly $2–3 per 1,000 questions, paid straight to the provider.
+## Which AI providers work?
+
+You need an API key from an AI provider. **You buy it from them; it is not
+included with PocketPurr**, and they bill you directly. These were tested on
+a real stick for everything (hearing, answers with tools, voice), in English
+and Hindi:
+
+| Provider | Get a key | Add credit / billing | Prices | How-to |
+| --- | --- | --- | --- | --- |
+| **OpenAI** (default) | [API keys](https://platform.openai.com/api-keys) | [Billing](https://platform.openai.com/settings/organization/billing/overview) | [Pricing](https://openai.com/api/pricing/) | [Quickstart](https://developers.openai.com/api/docs/quickstart) |
+| **Google Gemini** | [Get API key](https://aistudio.google.com/apikey) | [Billing](https://aistudio.google.com/docs/billing) | [Pricing](https://aistudio.google.com/docs/pricing) | [API key guide](https://aistudio.google.com/docs/api-key) |
+
+One key does all three jobs. You can still pick or type any model. Mixing
+providers also works (Claude as the brain and Groq for hearing and voice
+were tested too), and advanced users can point her at any OpenAI-compatible
+server such as Ollama or LM Studio (not tested by us).
+
+A typical reply costs about **$0.002–0.003** in API fees, roughly $2–3 per
+1,000 questions, paid straight to the provider.
 
 ## PocketPurr vs Meta Muse Charm
 
@@ -90,7 +111,8 @@ alternative on hardware that costs about $20.
 | Price | **$9** one-time + an M5StickC Plus2 (~$20) | $299 |
 | Where | Any country | US only (first run) |
 | Connection | Your WiFi | 5G (12 months of Verizon service included), WiFi |
-| Which AI | Your choice: Claude, OpenAI, Gemini, Groq or a local model | Meta's Muse |
+| Which AI | Your choice: OpenAI or Gemini (tested), Claude, Groq | Meta's Muse |
+| Running cost | Your own API key, about $2–3 per 1,000 replies | Included for 12 months |
 | Pet care | Hearts, feeding, petting, games, gifts, walks | Companion character |
 | Change it | Full source code included | No |
 
@@ -102,7 +124,7 @@ hotspot works).*
 
 - A **one-click installer** page: works in Chrome or Edge on Mac, Windows,
   Linux and Chromebook. Updates keep her name, hearts and memories.
-- A **setup guide** with where to get AI keys and what they cost.
+- A **setup guide** with where to get an AI key and what it costs.
 - The **full source code** (Arduino) to change her personality, name, voice
   or anything else.
 - Updates to version 1.x.
@@ -113,13 +135,21 @@ hotspot works).*
   AliExpress sell it for about $20.
 - A USB-C cable that carries data, and a computer with Chrome or Edge.
 - 2.4 GHz WiFi.
-- API keys from one or more AI providers.
+- **Your own AI API key** from OpenAI or Google Gemini (bought from them,
+  not included).
 
 ## FAQ
 
 **Do I need to know how to code?**
-No. The installer page does it all in about a minute. The source code is
-there if you'd like to change her.
+No. The installer page does it all in about a minute. You do need to create
+an API key on OpenAI's or Google's website and paste it in: the guide links
+to their own instructions. The source code is there if you'd like to change
+her.
+
+**Is the AI included?**
+No. You need your own OpenAI or Gemini API key and you pay the provider for
+what you use (about $2–3 per 1,000 replies). PocketPurr doesn't sell or
+resell AI credit.
 
 **Is PocketPurr a Tamagotchi?**
 It's Tamagotchi-style: a virtual pet that lives in a small device and likes
@@ -143,15 +173,24 @@ It's made for the M5StickC Plus2 (its screen, microphone, buzzer, motion
 sensor and memory). Other boards would need changes.
 
 **Can I use a local or offline model?**
-Yes: point any of the three jobs at an OpenAI-compatible server on your
-network, such as Ollama or LM Studio.
+Possibly: any of the three jobs can point at an OpenAI-compatible server on
+your network, such as Ollama or LM Studio. We haven't tested it, so it's for
+advanced users.
+
+**Will you help me set it up?**
+No one-to-one setup help, sorry. Every stick, computer, WiFi network and AI
+account is different, so we can't troubleshoot individual devices or
+accounts. The guide and the installer page cover the usual problems, and bug
+reports about PocketPurr itself are welcome as GitHub issues.
 
 **Refunds?**
-[REFUND POLICY]
+PocketPurr is a digital download, so all sales are final and there are no
+refunds. Check the requirements above before buying: an M5StickC Plus2 and
+your own AI key.
 
 ---
 
-Questions or ideas? [Open an issue](../../issues). · [Safety and terms](SAFETY.md)
+Bug reports and ideas: [open an issue](../../issues). · [Safety and terms](SAFETY.md)
 
 *PocketPurr is an independent project and is not affiliated with M5Stack,
 Meta, Bandai, Anthropic, OpenAI, Google or Groq. Product names belong to

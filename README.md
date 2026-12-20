@@ -11,13 +11,11 @@ coding needed.
 by M5Stack and other shops.*
 
 <p align="center">
-  <img src="media/meow_moods.gif" width="560" alt="PocketPurr's cat Meow on an M5StickC Plus2: napping, waking up, listening, thinking, talking, getting shaken and purring">
+  <img src="media/meow_moods.gif" width="600" alt="PocketPurr's cat Meow on an M5StickC Plus2: napping, waking up, listening, thinking, talking, getting shaken and purring">
 </p>
 
 <p align="center">
-  <a href="[BUY LINK]"><b>👉 Get PocketPurr: $9, one-time</b></a>
-  &nbsp;·&nbsp;
-  <a href="[VIDEO LINK]">▶️ Watch her in action</a>
+  <a href="https://veshishth.gumroad.com/l/pocketpurr"><b>👉 Get PocketPurr on Gumroad: $9, one-time</b></a>
 </p>
 
 > **Bring your own AI key (required, not included).** PocketPurr is the

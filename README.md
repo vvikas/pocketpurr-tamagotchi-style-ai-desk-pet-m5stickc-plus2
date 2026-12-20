@@ -80,6 +80,10 @@ server, no subscription.
 follow you, shake her and she gets dizzy and **MEOWs**, drop her and she gets
 scared, leave her alone and she naps (and yawns).
 
+**She saves battery while she sleeps.** When she naps, her screen fades down
+gently. After a few minutes asleep her screen and WiFi switch off; pick her
+up or press a button and she fades back on. Timers still ring on time.
+
 <p align="center">
   <img src="media/meow_faces.png" width="640" alt="Meow's expressions on PocketPurr: happy, sleepy, grumpy, listening, thinking, eating, in love and more">
 </p>
@@ -193,6 +197,13 @@ and are fine using WiFi. See the comparison above.
 Not from us. You pay the AI providers directly for what you use, usually a
 few cents a month for normal use, and you can set a spending limit on your
 key.
+
+**How long does the battery last?**
+The M5StickC Plus2 has a small 200 mAh battery, and talking with the screen
+on uses the most. When you leave her alone she dims, and after 5 minutes of
+napping her screen and WiFi switch off, so a charge lasts much longer. You
+can change the 5 minutes, or keep her screen on (dimmed), on her settings
+page. On USB-C power she can stay on all day.
 
 **Does she listen all the time?**
 No. She only records while you hold the button.

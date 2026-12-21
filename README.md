@@ -18,6 +18,11 @@ by M5Stack and other shops.*
   <a href="https://veshishth.gumroad.com/l/pocketpurr"><b>👉 Get PocketPurr on Gumroad: $9, one-time</b></a>
 </p>
 
+<p align="center">
+  <a href="https://youtube.com/shorts/0CTQOqFoO5I"><img src="media/pocketpurr_demo_poster.jpg" width="300" alt="Watch the PocketPurr demo on YouTube: ask Meow for a cat joke and she answers out loud"></a><br>
+  <a href="https://youtube.com/shorts/0CTQOqFoO5I"><b>▶ Watch the 1-minute demo</b></a>
+</p>
+
 > **Bring your own AI key (required, not included).** PocketPurr is the
 > software. To hear, think and talk she uses an AI provider's API that you
 > sign up for and pay for yourself: **OpenAI** or **Google Gemini**, both

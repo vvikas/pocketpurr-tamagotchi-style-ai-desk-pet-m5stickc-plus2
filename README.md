@@ -18,10 +18,12 @@ by M5Stack and other shops.*
   <a href="https://veshishth.gumroad.com/l/pocketpurr"><b>👉 Get PocketPurr on Gumroad: $9, one-time</b></a>
 </p>
 
-<p align="center">
-  <a href="https://youtube.com/shorts/0CTQOqFoO5I"><img src="media/pocketpurr_demo_poster.jpg" width="300" alt="Watch the PocketPurr demo on YouTube: ask Meow for a cat joke and she answers out loud"></a><br>
-  <a href="https://youtube.com/shorts/0CTQOqFoO5I"><b>▶ Watch the 1-minute demo</b></a>
-</p>
+<table align="center"><tr>
+<td align="center"><a href="https://youtube.com/shorts/0CTQOqFoO5I"><img src="media/pocketpurr_demo_poster.jpg" width="260" alt="Watch the PocketPurr demo on YouTube: ask Meow for a cat joke and she answers out loud"></a><br>
+<a href="https://youtube.com/shorts/0CTQOqFoO5I"><b>▶ Watch the 1-minute demo</b></a></td>
+<td align="center"><a href="https://youtube.com/shorts/bt-cKU8HZdw"><img src="media/pocketpurr_guard_poster.jpg" width="260" alt="New in PocketPurr 1.0.4: Meow on a fridge door, guarding it and telling you off when it's left open"></a><br>
+<a href="https://youtube.com/shorts/bt-cKU8HZdw"><b>▶ New: she guards the fridge</b></a> (40 s)</td>
+</tr></table>
 
 > **Bring your own AI key (required, not included).** PocketPurr is the
 > software. To hear, think and talk she uses an AI provider's API that you
@@ -79,6 +81,29 @@ server, no subscription.
   <img src="media/pocketpurr_care.png" width="720" alt="PocketPurr virtual pet care: Meow eating a fish on the M5StickC Plus2, with hearts showing your bond">
 </p>
 
+## She guards things (new in 1.0.4)
+
+- 🚪 **Doors and fridges.** Stick her on the fridge (her magnet holds), a
+  cupboard, a medicine drawer or the front door and say "guard the fridge".
+  She learns which way is open, counts openings, and calls out when it's
+  left open too long. She even wears a little guard cap while she watches.
+- 🧺 **Machines.** Put her on the washing machine, dishwasher or dryer and
+  say "guard the dishwasher": she feels it run and tells you when it's done.
+- 🗣️ **Your own rules, by voice.** "Tell me if the fridge stays open 20
+  seconds", "when it stops, beep ten times and say the laundry's done".
+  She beeps, flashes her red light and says it out loud. Each thing she
+  guards keeps its own rules, and her screen shows how many are watching it.
+
+> **Guard mode is a helpful extra, not a security or safety device.** It
+> senses doors and machines with a small motion sensor, so it isn't 100%
+> accurate. Don't rely on it where a missed alert could cause harm or loss.
+
+## Notes and reminders (new in 1.0.4)
+
+Say "remind me to buy milk tomorrow morning" or "note: dentist on Friday".
+She keeps to-dos, ideas and notes with dates, shows them in a list and a
+month calendar, and a badge on her home screen shows what's due today.
+
 ## She has moods
 
 19 expressions. Pick her up and she chirps, tilt her and her eyes
@@ -88,6 +113,8 @@ scared, leave her alone and she naps (and yawns).
 **She saves battery while she sleeps.** When she naps, her screen fades down
 gently. After a few minutes asleep her screen and WiFi switch off; pick her
 up or press a button and she fades back on. Timers still ring on time.
+With **Night off** on, she switches herself fully off in your quiet hours
+and wakes up by herself in the morning.
 
 <p align="center">
   <img src="media/meow_faces.png" width="640" alt="Meow's expressions on PocketPurr: happy, sleepy, grumpy, listening, thinking, eating, in love and more">
@@ -166,6 +193,7 @@ hotspot works).*
 - The **full source code** (Arduino) to change her personality, name, voice
   or anything else.
 - Updates to version 1.x.
+- **Updates over WiFi** from her settings page (from 1.0.4 on).
 
 ## What you need
 
@@ -209,6 +237,12 @@ on uses the most. When you leave her alone she dims, and after 5 minutes of
 napping her screen and WiFi switch off, so a charge lasts much longer. You
 can change the 5 minutes, or keep her screen on (dimmed), on her settings
 page. On USB-C power she can stay on all day.
+
+**Can she guard my door or my medicine?**
+She can watch a door, fridge or drawer and remind you, but she's not a
+security or safety device: a small motion sensor can miss a very gentle
+opening or mistake a bump for one. Use her as a friendly reminder, not for
+anything where a missed alert could cause harm or loss.
 
 **Does she listen all the time?**
 No. She only records while you hold the button.

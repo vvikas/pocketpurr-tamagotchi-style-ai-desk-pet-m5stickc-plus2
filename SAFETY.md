@@ -49,6 +49,17 @@ The stick has a small built-in lithium-polymer battery.
   other important decisions, and **never in an emergency**: call your local
   emergency number.
 
+## Guard mode, timers and reminders
+
+Guard mode (doors, drawers and machines), timers, reminders and notes are
+conveniences, not safety, security, medical or alarm devices. They are not
+100% accurate: the motion sensor can miss a gentle opening or a quiet machine
+or take a bump for an event, and nothing is watched while she is asleep, off
+the door, without power or out of battery. Never rely on PocketPurr where a
+missed or false alert could cause injury, harm or loss, for example medicine
+doses, children or pets, home security, or appliances that could overheat,
+leak or catch fire.
+
 ## Privacy
 
 - PocketPurr records sound **only while you hold the M5 button**. That recording,

@@ -179,7 +179,6 @@ alternative on hardware that costs about $20.
 | Which AI | Your choice: OpenAI or Gemini (tested), Claude, Groq | Meta's Muse |
 | Running cost | Your own API key, about $2–3 per 1,000 replies | Included for 12 months |
 | Pet care | Hearts, feeding, petting, games, gifts, walks | Companion character |
-| Change it | Full source code included | No |
 
 *Muse Charm details from Meta's product page, December 2026. Muse Charm works
 away from WiFi on its own cellular connection; PocketPurr needs WiFi (a phone
@@ -190,8 +189,8 @@ hotspot works).*
 - A **one-click installer** page: works in Chrome or Edge on Mac, Windows,
   Linux and Chromebook. Updates keep her name, hearts and memories.
 - A **setup guide** with where to get an AI key and what it costs.
-- The **full source code** (Arduino) to change her personality, name, voice
-  or anything else.
+- A **licence key** in your receipt that unlocks her on up to **2 sticks**.
+  She checks it once over the internet, then works for good.
 - Updates to version 1.x.
 - **Updates over WiFi** from her settings page (from 1.0.4 on).
 
@@ -209,8 +208,13 @@ hotspot works).*
 **Do I need to know how to code?**
 No. The installer page does it all in about a minute. You do need to create
 an API key on OpenAI's or Google's website and paste it in: the guide links
-to their own instructions. The source code is there if you'd like to change
-her.
+to their own instructions.
+
+**How does the licence key work?**
+After installing, she shows an *Unlock PocketPurr* screen. Open her page on
+your phone, paste the key from your Gumroad receipt and press Unlock. One key
+works on 2 sticks, and reinstalling or updating the same stick keeps the
+unlock.
 
 **Is the AI included?**
 No. You need your own OpenAI or Gemini API key and you pay the provider for

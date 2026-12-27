@@ -10,6 +10,17 @@ by M5Stack. Follow M5Stack's own safety instructions for the device as well.
 
 The stick has a small built-in lithium-polymer battery.
 
+**Check it before every use**, and before you put it on to wear (posture mode):
+
+- Lay the stick on a flat table. It should sit **flat and not rock**. The
+  case should be **closed all round, with no gap or bulge** and no part
+  pushed out.
+- It should not feel hot when it hasn't been charging, and it should not
+  smell sweet or of chemicals.
+- If any of these is wrong, the battery may be **puffed (swollen)**. Don't
+  use it, don't charge it and don't press on it. Do what the first point
+  below says.
+
 - **Stop using it at once** if the battery or case is **swollen, bulging,
   cracked, unusually hot, leaking or smells odd**. Don't charge it again.
   Put it somewhere it can't catch fire (on a tile or metal surface, away
@@ -21,6 +32,15 @@ The stick has a small built-in lithium-polymer battery.
 - Keep it away from heat, direct sun (a car dashboard), water and other
   liquids. Don't crush, bend, puncture or open it.
 - Don't wear it or keep it in a pocket while it charges.
+
+## Wearing it (posture mode)
+
+- Take it off if it gets warm against you, and don't wear it while it charges.
+- If you hang it from a cord round your neck, use a **breakaway (safety)
+  lanyard** that comes apart when pulled. Take it off before you sleep,
+  exercise or work near machinery, and keep cords away from children.
+- Posture mode is a reminder, not a medical device. For back or neck pain,
+  see a doctor or physiotherapist.
 
 ## Hearing
 

@@ -22,7 +22,9 @@ by M5Stack and other shops.*
 <td align="center"><a href="https://youtube.com/shorts/0CTQOqFoO5I"><img src="media/pocketpurr_demo_poster.jpg" width="260" alt="Watch the PocketPurr demo on YouTube: ask Meow for a cat joke and she answers out loud"></a><br>
 <a href="https://youtube.com/shorts/0CTQOqFoO5I"><b>▶ Watch the 1-minute demo</b></a></td>
 <td align="center"><a href="https://youtube.com/shorts/bt-cKU8HZdw"><img src="media/pocketpurr_guard_poster.jpg" width="260" alt="New in PocketPurr 1.0.4: Meow on a fridge door, guarding it and telling you off when it's left open"></a><br>
-<a href="https://youtube.com/shorts/bt-cKU8HZdw"><b>▶ New: she guards the fridge</b></a> (40 s)</td>
+<a href="https://youtube.com/shorts/bt-cKU8HZdw"><b>▶ She guards the fridge</b></a> (40 s)</td>
+<td align="center"><a href="https://youtube.com/shorts/sV7sdyOOQhE"><img src="media/pocketpurr_posture_poster.jpg" width="260" alt="New in PocketPurr 1.0.7: hang Meow on your back and she beeps when you slouch"></a><br>
+<a href="https://youtube.com/shorts/sV7sdyOOQhE"><b>▶ New: she fixes your slouch</b></a> (30 s)</td>
 </tr></table>
 
 > **Bring your own AI key (required, not included).** PocketPurr is the
@@ -97,6 +99,19 @@ server, no subscription.
 > **Guard mode is a helpful extra, not a security or safety device.** It
 > senses doors and machines with a small motion sensor, so it isn't 100%
 > accurate. Don't rely on it where a missed alert could cause harm or loss.
+
+## She watches your posture (new in 1.0.7)
+
+- 🪑 **Slouch, and she beeps.** Hang her on your upper back and say "watch
+  my posture". A short beep-guided setup learns your straight and your
+  slouch, no buttons. Slouch for 5 seconds and she beeps; stay slouched and
+  each nudge gets longer. Sit up and she goes quiet.
+- 📊 **Ask how you did.** "How was my posture today?" and she tells you your
+  upright time and how often you slouched.
+
+> **Check the battery before you wear her** (it must sit flat, not puffed),
+> and see [SAFETY.md](SAFETY.md). Posture mode is a reminder, not a medical
+> device.
 
 ## Notes and reminders (new in 1.0.4)
 
